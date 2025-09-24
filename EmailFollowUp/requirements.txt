@@ -1,0 +1,7 @@
+azure-functions
+requests
+msal
+python-dotenv
+python-dateutil
+azure-data-tables
+azure-identity
