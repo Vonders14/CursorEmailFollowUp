@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Email Follow-up System
 
 An automated email follow-up system built with Azure Functions and Python that sends initial emails and intelligently follows up based on reply detection.
@@ -255,3 +256,7 @@ If you encounter issues:
 ---
 
 **Built with ❤️ using Azure Functions, Python, and Microsoft Graph API**
+=======
+# CursorEmailFollowUp
+CursorEmailFollowUp
+>>>>>>> 2f7efcad71db9770f32a07b4ce5a32a6b9d5d090
